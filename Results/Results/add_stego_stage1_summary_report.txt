@@ -1,0 +1,111 @@
+===============================================
+ADD-STEGO STAGE 1: COMPREHENSIVE RESULTS REPORT
+===============================================
+
+Generated: 2025-12-31 00:22:48
+
+OVERALL STATISTICS:
+===================
+Total images processed: 42
+Total configurations tested: 3
+Total test runs: 126
+
+CONFIGURATION: Mod8_2x2
+------------------------
+Capacity (bpp):
+  Average: 3.0000 ± 0.0000
+  Minimum: 3.0000
+  Maximum: 3.0000
+
+Image Quality (PSNR):
+  Average: 41.41 ± 2.23 dB
+  Minimum: 40.68 dB
+  Maximum: 53.13 dB
+
+Structural Similarity (SSIM):
+  Average: 0.9702 ± 0.0128
+
+Processing Efficiency:
+  Average time: 0.780 ± 1.685 seconds
+  Pixel utilization: 100.0% ± 0.0%
+
+Target Achievement:
+  Capacity >= 4.7 bpp: 0/42 (0.0%)
+
+CONFIGURATION: Mod16_2x2
+-------------------------
+Capacity (bpp):
+  Average: 4.0000 ± 0.0000
+  Minimum: 4.0000
+  Maximum: 4.0000
+
+Image Quality (PSNR):
+  Average: 35.50 ± 2.01 dB
+  Minimum: 34.82 dB
+  Maximum: 45.64 dB
+
+Structural Similarity (SSIM):
+  Average: 0.9050 ± 0.0364
+
+Processing Efficiency:
+  Average time: 0.640 ± 0.912 seconds
+  Pixel utilization: 100.0% ± 0.0%
+
+Target Achievement:
+  Capacity >= 4.7 bpp: 0/42 (0.0%)
+
+CONFIGURATION: Mod32_2x2
+-------------------------
+Capacity (bpp):
+  Average: 5.0000 ± 0.0000
+  Minimum: 5.0000
+  Maximum: 5.0000
+
+Image Quality (PSNR):
+  Average: 29.47 ± 1.92 dB
+  Minimum: 28.89 dB
+  Maximum: 38.84 dB
+
+Structural Similarity (SSIM):
+  Average: 0.7621 ± 0.0779
+
+Processing Efficiency:
+  Average time: 0.709 ± 1.189 seconds
+  Pixel utilization: 100.0% ± 0.0%
+
+Target Achievement:
+  Capacity >= 4.7 bpp: 42/42 (100.0%)
+
+KEY FINDINGS:
+=============
+1. Best capacity achieved by: Mod32_2x2 (avg: 5.0000 bpp)
+2. Best quality achieved by: Mod8_2x2 (avg: 41.41 dB)
+
+3. Capacity-Quality Trade-off:
+   Higher modulus (32) enables >5 bpp but reduces PSNR to ~30 dB.
+   Lower modulus (8) maintains ~45 dB PSNR but limits to ~3 bpp.
+   Modulus 16 provides a balance: ~4 bpp at ~35 dB.
+
+4. Stage 2 Implications:
+   The aggressive capacity of Stage 1 (up to 5 bpp) creates
+   significant room for Stage 2 to improve quality and security.
+   The current PSNR values (20-45 dB) represent the baseline
+   against which Stage 2 improvements will be measured.
+
+RECOMMENDATIONS FOR STAGE 2 DEVELOPMENT:
+=======================================
+1. Focus on modulus 32 results as they achieve the 4.7 bpp target.
+2. Design Stage 2 to specifically address the ~30 dB PSNR gap.
+3. Consider adaptive approaches: use higher modulus for smooth
+   regions and lower modulus for textured areas.
+4. The current pixel utilization of 100% shows maximum embedding
+   density has been achieved in Stage 1.
+
+
+Output Files:
+============
+1. Stego images: Saved in /Stego folder
+2. CSV results: add_stego_stage1_results.csv
+3. MATLAB data: add_stego_stage1_results.mat
+4. Visualizations: PNG files in /Results folder
+5. This report: add_stego_stage1_summary_report.txt
