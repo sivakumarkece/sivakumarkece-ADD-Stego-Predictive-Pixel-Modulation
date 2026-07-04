@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "ADD-Stego: Adaptive Dual-Domain Reversible Data Hiding with Predictive Pixel Modulation"
+message: "If you use this software, please cite the associated paper."
+authors:
+  - family-names: "Sivakumar"
+    given-names: "K"
+  - family-names: "Chandra Sekhar Rao"
+    given-names: "T"
+  - family-names: "Shyamala"
+    given-names: "R"
+  - family-names: "Senthil Kumar"
+    given-names: "K"
+version: "1.0.0"
+date-released: "2026-01-05"
